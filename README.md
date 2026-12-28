@@ -2,6 +2,8 @@
 
 Ultralight native Windows system tray battery monitor for wireless ATK 8K mice, written in pure Rust using Win32 (`Shell_NotifyIconW`, GDI32) and `hidapi`.
 
+![mouse-batt preview](assets/preview.png)
+
 ## Tested Hardware
 
 - **Receiver:** ATK `8k dongle-L1` (`VID_373B:PID_1155`)
